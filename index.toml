@@ -1,0 +1,9 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/accretion/economy.json"
+hash = "6a7b3ccf36f340524d71f2c1ff979baf33188398c7aa19cc6f3b7a212287c631"
+
+[[files]]
+file = "mods/accretion-neoforge-1.21.1-0.3.0.jar"
+hash = "810adaf36fb7480e1c88d45e7623208ae448faf56dc34c443eb238ef059d7ac0"

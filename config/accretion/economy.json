@@ -1,0 +1,497 @@
+{
+  "startOnPlot": true,
+  "breakValue": 1.0,
+  "critChance": 0.05,
+  "critPower": 5.0,
+  "itemDropChance": 0.35,
+  "lowerTierChance": 0.4,
+  "comboWindowMs": 3000,
+  "milestones": [
+    10,
+    25,
+    50,
+    100,
+    150,
+    200,
+    250,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000
+  ],
+  "milestoneMult": 2.0,
+  "maxMachinesPerType": 8,
+  "resonancePerLink": 0.05,
+  "markOutput": 0.05,
+  "markLink": 0.25,
+  "partsPerMark": [
+    1,
+    2,
+    3
+  ],
+  "plotRadius": 4,
+  "shardThreshold": 1.0E8,
+  "shardExponent": 0.35,
+  "shardBonus": 0.05,
+  "offlineEfficiency": 0.25,
+  "offlineCapHours": 12.0,
+  "autoBuyBudget": 0.25,
+  "generators": [
+    {
+      "name": "Dust Condenser",
+      "cost": 15.0,
+      "growth": 1.13,
+      "rate": 0.3
+    },
+    {
+      "name": "Ember Kiln",
+      "cost": 200.0,
+      "growth": 1.14,
+      "rate": 2.0
+    },
+    {
+      "name": "Crystal Lattice",
+      "cost": 3000.0,
+      "growth": 1.15,
+      "rate": 14.0
+    },
+    {
+      "name": "Plasma Forge",
+      "cost": 50000.0,
+      "growth": 1.16,
+      "rate": 110.0
+    },
+    {
+      "name": "Void Engine",
+      "cost": 900000.0,
+      "growth": 1.17,
+      "rate": 950.0
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "core_tier",
+      "name": "Deeper Core",
+      "desc": "Break value x4. The Core yields better items.",
+      "currency": "MATTER",
+      "effect": "CORE_TIER",
+      "cost": 100.0,
+      "growth": 25.0,
+      "value": 4.0,
+      "max": 5,
+      "permanent": false
+    },
+    {
+      "id": "strikes",
+      "name": "Heavy Strikes",
+      "desc": "Break value x1.6.",
+      "currency": "MATTER",
+      "effect": "BREAK_MULT",
+      "cost": 40.0,
+      "growth": 5.0,
+      "value": 1.6,
+      "max": 60,
+      "permanent": false
+    },
+    {
+      "id": "swift",
+      "name": "Swift Hands",
+      "desc": "Mine the Core 25% faster.",
+      "currency": "MATTER",
+      "effect": "MINE_SPEED",
+      "cost": 60.0,
+      "growth": 6.0,
+      "value": 0.25,
+      "max": 8,
+      "permanent": false
+    },
+    {
+      "id": "crit",
+      "name": "Fault Lines",
+      "desc": "+5% critical chance.",
+      "currency": "MATTER",
+      "effect": "CRIT_CHANCE",
+      "cost": 250.0,
+      "growth": 8.0,
+      "value": 0.05,
+      "max": 9,
+      "permanent": false
+    },
+    {
+      "id": "crit_power",
+      "name": "Shatterpoint",
+      "desc": "Criticals hit for +3x more.",
+      "currency": "MATTER",
+      "effect": "CRIT_POWER",
+      "cost": 600.0,
+      "growth": 12.0,
+      "value": 3.0,
+      "max": 10,
+      "permanent": false
+    },
+    {
+      "id": "momentum",
+      "name": "Momentum",
+      "desc": "Keep mining to build a combo: +25% maximum.",
+      "currency": "MATTER",
+      "effect": "COMBO_MAX",
+      "cost": 400.0,
+      "growth": 10.0,
+      "value": 25.0,
+      "max": 8,
+      "permanent": false
+    },
+    {
+      "id": "synergy",
+      "name": "Core Siphon",
+      "desc": "Each break also gives 2% of your Matter per second.",
+      "currency": "MATTER",
+      "effect": "SYNERGY",
+      "cost": 1500.0,
+      "growth": 9.0,
+      "value": 0.02,
+      "max": 10,
+      "permanent": false
+    },
+    {
+      "id": "catalysis",
+      "name": "Catalysis",
+      "desc": "All generators x1.5.",
+      "currency": "MATTER",
+      "effect": "GEN_MULT",
+      "cost": 1000.0,
+      "growth": 9.0,
+      "value": 1.5,
+      "max": 60,
+      "permanent": false
+    },
+    {
+      "id": "harmonics",
+      "name": "Harmonics",
+      "desc": "+3% resonance per link between different machines.",
+      "currency": "MATTER",
+      "effect": "RESONANCE",
+      "cost": 5000.0,
+      "growth": 15.0,
+      "value": 0.03,
+      "max": 5,
+      "permanent": false
+    },
+    {
+      "id": "expand",
+      "name": "Expand Plot",
+      "desc": "Plot radius +2. Kept forever.",
+      "currency": "MATTER",
+      "effect": "PLOT_SIZE",
+      "cost": 500.0,
+      "growth": 12.0,
+      "value": 2.0,
+      "max": 10,
+      "permanent": true
+    },
+    {
+      "id": "density",
+      "name": "Density",
+      "desc": "All Matter x2.",
+      "currency": "SHARDS",
+      "effect": "ALL_MULT",
+      "cost": 3.0,
+      "growth": 3.0,
+      "value": 2.0,
+      "max": 100,
+      "permanent": true
+    },
+    {
+      "id": "primordial",
+      "name": "Primordial Matter",
+      "desc": "Start each run with Matter: 500, then x20 per level.",
+      "currency": "SHARDS",
+      "effect": "START_MATTER",
+      "cost": 2.0,
+      "growth": 4.0,
+      "value": 20.0,
+      "max": 8,
+      "permanent": true
+    },
+    {
+      "id": "drone",
+      "name": "Core Drone",
+      "desc": "Breaks the Core for you, +1 per second.",
+      "currency": "SHARDS",
+      "effect": "AUTO_MINE",
+      "cost": 4.0,
+      "growth": 3.0,
+      "value": 1.0,
+      "max": 10,
+      "permanent": true
+    },
+    {
+      "id": "assembler",
+      "name": "Assembler",
+      "desc": "Automatically buys generators.",
+      "currency": "SHARDS",
+      "effect": "AUTO_BUY",
+      "cost": 8.0,
+      "growth": 1.0,
+      "value": 1.0,
+      "max": 1,
+      "permanent": true
+    },
+    {
+      "id": "researcher",
+      "name": "Researcher",
+      "desc": "Automatically buys Matter upgrades.",
+      "currency": "SHARDS",
+      "effect": "AUTO_UPGRADE",
+      "cost": 25.0,
+      "growth": 1.0,
+      "value": 1.0,
+      "max": 1,
+      "permanent": true
+    },
+    {
+      "id": "dormancy",
+      "name": "Dormancy",
+      "desc": "+15% offline efficiency.",
+      "currency": "SHARDS",
+      "effect": "OFFLINE",
+      "cost": 3.0,
+      "growth": 2.5,
+      "value": 0.15,
+      "max": 5,
+      "permanent": true
+    },
+    {
+      "id": "memory",
+      "name": "Core Memory",
+      "desc": "Start each run with +1 Deeper Core.",
+      "currency": "SHARDS",
+      "effect": "KEEP_TIER",
+      "cost": 5.0,
+      "growth": 3.0,
+      "value": 1.0,
+      "max": 5,
+      "permanent": true
+    }
+  ],
+  "feedTiers": [
+    16,
+    96,
+    400,
+    1500
+  ],
+  "feeds": [
+    {
+      "item": "minecraft:dirt",
+      "bonus": "BREAK",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:oak_log",
+      "bonus": "BREAK",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:cobblestone",
+      "bonus": "BREAK",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:oak_sapling",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:wheat_seeds",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:apple",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:bread",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:cooked_beef",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:leather",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:sugar_cane",
+      "bonus": "ITEMS",
+      "value": 0.01,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:coal",
+      "bonus": "GENERATORS",
+      "value": 0.02,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:sand",
+      "bonus": "GENERATORS",
+      "value": 0.02,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:clay_ball",
+      "bonus": "GENERATORS",
+      "value": 0.02,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:ice",
+      "bonus": "GENERATORS",
+      "value": 0.02,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:raw_iron",
+      "bonus": "GENERATORS",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:raw_copper",
+      "bonus": "GENERATORS",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:raw_gold",
+      "bonus": "GENERATORS",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:redstone",
+      "bonus": "GENERATORS",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "bonus": "GENERATORS",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:quartz",
+      "bonus": "GENERATORS",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:glowstone_dust",
+      "bonus": "GENERATORS",
+      "value": 0.03,
+      "scale": 1.0
+    },
+    {
+      "item": "minecraft:diamond",
+      "bonus": "ALL",
+      "value": 0.03,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:emerald",
+      "bonus": "ALL",
+      "value": 0.03,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:obsidian",
+      "bonus": "ALL",
+      "value": 0.03,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "bonus": "ALL",
+      "value": 0.03,
+      "scale": 0.25
+    },
+    {
+      "item": "minecraft:ancient_debris",
+      "bonus": "ALL",
+      "value": 0.03,
+      "scale": 0.125
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "bonus": "ALL",
+      "value": 0.03,
+      "scale": 0.125
+    },
+    {
+      "item": "minecraft:blaze_rod",
+      "bonus": "ALL",
+      "value": 0.03,
+      "scale": 0.125
+    }
+  ],
+  "engine": [
+    {
+      "name": "Foundation",
+      "matter": 1.0E16,
+      "shards": 1000.0,
+      "tiers": 12
+    },
+    {
+      "name": "Containment Ring",
+      "matter": 1.0E22,
+      "shards": 100000.0,
+      "tiers": 25
+    },
+    {
+      "name": "Field Coils",
+      "matter": 1.0E28,
+      "shards": 5000000.0,
+      "tiers": 40
+    },
+    {
+      "name": "Ignition Array",
+      "matter": 1.0E32,
+      "shards": 1.0E8,
+      "tiers": 55
+    },
+    {
+      "name": "Singularity",
+      "matter": 1.0E36,
+      "shards": 2.0E9,
+      "tiers": 75
+    }
+  ],
+  "engineStageMult": 1.25,
+  "engineCompleteMult": 10.0
+}

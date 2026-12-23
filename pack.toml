@@ -1,0 +1,12 @@
+name = "Accretion"
+version = "0.3.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "57b9417927cacf1930f18dced02e5dc505ead1a2393831267b4cf2195ab291c1"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
