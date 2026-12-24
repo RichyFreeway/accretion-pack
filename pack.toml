@@ -1,11 +1,11 @@
 name = "Accretion"
-version = "0.3.1"
+version = "0.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b50a5ca07f80899f10cf7676e49dfa519dbc28965ebce229593f8379c4869567"
+hash = "e9606d08a0949aceb56468fa71d946340795708fc535cf2574baa0698d7789d7"
 
 [versions]
 minecraft = "1.21.1"

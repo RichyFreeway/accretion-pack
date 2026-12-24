@@ -5,5 +5,5 @@ file = "config/accretion/economy.json"
 hash = "6a7b3ccf36f340524d71f2c1ff979baf33188398c7aa19cc6f3b7a212287c631"
 
 [[files]]
-file = "mods/accretion-neoforge-1.21.1-0.3.1.jar"
-hash = "911bb519e647a4f493dbcafe0b4470d0ebe7d341f252a63dec3d957368cc73de"
+file = "mods/accretion-neoforge-1.21.1-0.4.0.jar"
+hash = "3d332782f113ca4083b651d319868a03517bc3036ae9c79c8b8408c625ff9f38"
